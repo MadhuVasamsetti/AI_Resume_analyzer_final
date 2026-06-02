@@ -107,10 +107,10 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ANALYZER SECTION */}
+      
       <section className="analyzer-section" ref={uploadRef}>
         <div className="analyzer-content">
-          {/* Left Side: Description */}
+          
           <motion.div
             className="analyzer-left"
             initial={{ opacity: 0, x: -50 }}
@@ -131,7 +131,7 @@ const Home = () => {
             <p>Click the button in the box to upload your resume and see your results!</p>
           </motion.div>
 
-          {/* Right Side: Upload Box */}
+          
           <motion.div
             className="analyzer-right"
             initial={{ opacity: 0, x: 50 }}
@@ -144,7 +144,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* FEATURES SECTION */}
+      
       <section className="features-page">
         <motion.h1
           initial="hidden"
@@ -210,7 +210,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
+      
       <section className="testimonials">
         <h1>What Users Say</h1>
 
@@ -231,7 +231,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* CTA SECTION */}
+      
       <section className="cta-section">
         <h1>Ready to Improve Your Resume?</h1>
         <button className="nav-btn" onClick={handleAnalyzeClick}>
@@ -239,7 +239,7 @@ const Home = () => {
         </button>
       </section>
 
-      {/* FOOTER */}
+      
       <footer className="footer">
         © 2026 AI Resume Analyzer | Built with ❤️ by You
       </footer>
